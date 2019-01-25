@@ -1,4 +1,4 @@
-Question 1:
+![](C:\Users\ak058214\Pictures\Saved Pictures\Python Deeplearning\ICP1)Question 1:
 
 Differences between Python 2 & 3
 
