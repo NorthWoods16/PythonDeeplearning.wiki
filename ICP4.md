@@ -4,4 +4,4 @@
 
 3. The number of mislabeled points changed from 1 to 2
 
-https://imgur.com/8CIFKab
+![](https://imgur.com/8CIFKab)
